@@ -8,7 +8,7 @@
 <br/>
 
 <a href="https://github.com/jamu-gg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=00F0FF&background=00000000&center=true&vCenter=true&width=650&lines=%3E+INITIALIZING+NEURAL+INTERFACE...;%3E+SCANNING+USER+PROFILE...;%3E+SUBJECT+IDENTIFIED%3A+PRAHARA;%3E+ACCESS+GRANTED+%E2%9C%94;%3E+WELCOME+TO+MY+SYSTEM" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=00F0FF&background=00000000&center=true&vCenter=true&width=650&lines=%3E+INITIALIZING+NEURAL+INTERFACE...;%3E+SCANNING+USER+PROFILE...;%3E+SUBJECT+IDENTIFIED%3A+RYU;%3E+ACCESS+GRANTED+%E2%9C%94;%3E+WELCOME+TO+MY+SYSTEM" alt="Typing SVG" />
 </a>
 
 <br/>

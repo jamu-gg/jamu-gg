@@ -25,7 +25,7 @@
 <!-- ================= PROFILE HEADER ================= -->
 <div align="center">
 
-# ⟦ PRAHARA ⟧
+# ⟦ PRA ⟧
 
 ### `Software Engineer` **//** `AI Enthusiast` **//** `Mobile Developer`
 
@@ -44,7 +44,7 @@
 
 ```yaml
 SYSTEM_INFO:
-  subject     : Prahara
+  subject     : PRA
   role        : Software Engineer / AI Enthusiast / Mobile Developer
   affiliation : Siber School
   location    : Earth
